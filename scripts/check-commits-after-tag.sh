@@ -1,3 +1,4 @@
+#!/usr/bin/env bash
 # This script checks the commits after the last tag in all the repositories and
 # prints the commit messages for those commits
 
