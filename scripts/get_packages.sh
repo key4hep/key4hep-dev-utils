@@ -23,5 +23,8 @@ packages=(
     # HEP-FCC
     "hep-fcc/k4reccalorimeter"
     # "hep-fcc/fccanalyses"
+
+    # LCContent
+    "PandoraPFAOrg/LCContent"
     )
 
